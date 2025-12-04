@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Permissions -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="28" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:label="@string/name"
+        android:icon="@drawable/logo1"
+        android:roundIcon="@drawable/logo1"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.NewsonKioskSystem"
+        tools:targetApi="31">
+
+        <!-- Main Activity -->
+        <activity
+            android:name=".Activity.MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Other Activities -->
+        <activity android:name=".Activity.Order_Activity" android:exported="true" />
+        <activity android:name=".Activity.start_activity" android:exported="true" />
+        <activity android:name=".Activity.Paneling_activity" android:exported="true" />
+        <activity android:name=".Activity.plumbing_activity" android:exported="true" />
+        <activity android:name=".Activity.cement_activity" android:exported="true" />
+        <activity android:name=".Activity.cart_activity" android:exported="true" />
+        <activity android:name=".Activity.dorp_activity" android:exported="true" />
+        <activity android:name=".Activity.handpower_activity" android:exported="true" />
+        <activity android:name=".Activity.bricksnblocks_activity" android:exported="true" />
+        <activity android:name=".Activity.electricalsupplies_activity" android:exported="true" />
+        <activity android:name=".Activity.insulation_activity" android:exported="true" />
+        <activity android:name=".Activity.paintncoatings_activity" android:exported="true" />
+        <activity android:name=".Activity.Activity_QR" android:exported="true" />
+        <activity android:name=".Activity.CustomerAddress_Activity" android:exported="true" />
+        <activity android:name=".Activity.CustomScannerActivity" android:exported="true" />
+        <activity android:name=".Activity.DisplayQRCodeDataActivity" android:exported="true" />
+        <activity android:name=".Activity.SearchOrderActivity" android:exported="true" />
+        <activity android:name=".Activity.OrderHistory" android:exported="true" />
+
+    </application>
+
+</manifest>

@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_title1">NewsonKioskSystem</string>
+    <string name="app_name">NEWSONKIOSKSYSTEM</string>
+    <string name="press_to_order">Press to Order</string>
+    <string name="newson_trading">NEWSON TRADING</string>
+    <string name="supplies">SUPPLIES</string>
+    <string name="app_title">Newson Trading Supplies</string>
+    <string name="search_hint">Search</string>
+    <string name="main_content_message">Find hardware supplies by searching or by choosing a category on the left side</string>
+    <string name="category_nails">Nails</string>
+    <string name="Anchor">AnchorBolt</string>
+    <string name="Paneling">Paneling</string>
+    <string name="cement">Cement and Concrete</string>
+    <string name="category_4">Category 4</string>
+    <string name="category">Category</string>
+    <string name="addProduct">Add a Product</string>
+    <string name="plumbing_parts">Plumbing Parts</string>
+    <string name="paint_and_coatings">Paint and Coatings</string>
+    <string name="bricks_and_blocks">Bricks and Blocks</string>
+    <string name="electrical_supplies">Electrical Supplies</string>
+    <string name="hand_and_power_tools">Hand and Power Tools</string>
+    <string name="metals">Metals</string>
+    <string name="insulation_materials">Insulation Materials</string>
+    <string name="name">NTS KIOSK</string>
+
+</resources>
